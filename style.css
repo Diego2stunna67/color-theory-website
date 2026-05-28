@@ -34,8 +34,32 @@
     text-align: center;
     min-height: 75px;
 }
-.red-orange{
+.yellow-orange{
     background-color:#FF4500;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.red-orange{
+    background-color: #FFA500;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.red-violet{
+    background-color: #C71585;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.blue-violet{
+    background-color: #8A2BE2;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.blue-green{
+    background-color: #008000;
     padding: 20px;
     text-align: center;
     min-height: 75px;
@@ -46,9 +70,231 @@
     text-align: center;
     min-height: 75px;
 }
-.blue-purple{
-    background-color: #8A2BE2;
+.warm-red{
+    background-color: #b81702;
     padding: 20px;
     text-align: center;
     min-height: 75px;
+}
+.warm-orange{
+    background-color: #ec3f13;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.warm-yellow{
+    background-color: #fa5e1f;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.warm-red-orange{
+    background-color: #ff931f;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.warm-orange-yellow{
+    background-color: #ffad33;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.warm-yellow-orange{
+    background-color: #ffb950;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.cool-blue{
+    background-color: #4cc9f0;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.cool-green{
+    background-color: #4895EF;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.cool-purple{
+    background-color: #4361EE;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.cool-light{
+    background-color: #10a7a7;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.teal{
+    background-color: #560BAD;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.violet{
+    background-color: #7209B7;
+    padding: 20px;
+    text-align: center;
+    min-height: 75px;
+}
+.analogous{
+    background-color: #ffb703;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.analogous1{
+    background-color: #caf0f8;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.analogous2{
+    background-color: #ADE8F4;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.analogous3{
+    background-color: #90E0EF;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.analogous4{
+    background-color: #48CAE4;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.analogous5{
+    background-color: #00B4D8;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.analogous6{
+    background-color: #0077B6;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.triadic1{
+    background-color: #289045;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.triadic2{
+    background-color: #ecac32;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.triadic3{
+    background-color: #602fbd;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.triadic4{
+    background-color: #000000;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.tetradic1{
+    background-color: #6768e1;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.tetradic2{
+    background-color: #e065e1;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.tetradic3{
+    background-color: #e3e26a;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.tetradic4{
+    background-color: #65dd64;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.tetradic5{
+    background-color: #ff4500;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE1{
+    background-color: #a2d2ff;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE2{
+    background-color: #bde0fe;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE3{
+    background-color: #ffafcc;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE4{
+    background-color: #ffc8dd;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE5{
+    background-color: #cdb4db;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE6{
+    background-color: #ffb703;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE7{
+    background-color: #ffb703;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE8{
+    background-color: #ffb703;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE9{
+    background-color: #ffb703;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
+}
+.PALETTE10{
+    background-color: #ffb703;
+    padding: 20px;
+    text-align: center;
+    min-height: 15px;
 }
