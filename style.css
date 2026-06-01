@@ -298,3 +298,7 @@
     text-align: center;
     min-height: 15px;
 }
+body{
+    background-color: #cdd8a5;
+    font-family: Arial, sans-serif;
+}
